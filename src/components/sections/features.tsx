@@ -25,7 +25,7 @@ const features = [
     icon: <Truck className="w-8 h-8 text-primary" />,
     title: 'Motor Vehicle',
     description: 'Keep your deliveries moving with our trusted motor vehicle dispatch fleet. We specialize in on-time transport, route coordination, and dedicated driver support.',
-    image: { src: "https://placehold.co/500x300.png", hint: "truck fleet" }
+    image: { src: "/file/user-request-image.png", hint: "truck fleet" }
   },
   {
     icon: <Bot className="w-8 h-8 text-primary" />,
