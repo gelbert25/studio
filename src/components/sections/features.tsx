@@ -7,37 +7,37 @@ const features = [
     icon: <Plane className="w-8 h-8 text-primary" />,
     title: 'Aircraft',
     description: 'We specialize in aircraft dispatch solutions for cargo, charter, and scheduled air transport. Whether domestic or international, we coordinate every flight with precision and speed.',
-    image: { src: "/file/aircraft.png", hint: "cargo plane" }
+    image: { src: "/aircraft.png", hint: "cargo plane" }
   },
   {
     icon: <Ship className="w-8 h-8 text-primary" />,
     title: 'Ferry',
     description: 'Our ferry dispatch service keeps your operations moving across the water with precision and care. We handle logistics, scheduling, and coordination so every trip runs like clockwork.',
-    image: { src: "/file/ferry.png", hint: "ferry ship" }
+    image: { src: "/ferry.png", hint: "ferry ship" }
   },
   {
     icon: <Train className="w-8 h-8 text-primary" />,
     title: 'Railroads',
     description: 'Specializing in rail freight logistics, we offer dependable and efficient train-based transport for businesses that need to move bulk goods the smart way.',
-    image: { src: "/file/railroads.png", hint: "freight train" }
+    image: { src: "/railroads.png", hint: "freight train" }
   },
   {
     icon: <Truck className="w-8 h-8 text-primary" />,
     title: 'Motor Vehicle',
     description: 'Keep your deliveries moving with our trusted motor vehicle dispatch fleet. We specialize in on-time transport, route coordination, and dedicated driver support.',
-    image: { src: "/file/motor-vehicle.png", hint: "truck fleet" }
+    image: { src: "/motor-vehicle.png", hint: "truck fleet" }
   },
   {
     icon: <Bot className="w-8 h-8 text-primary" />,
     title: 'Drones & Robots',
     description: 'Welcome to the future of dispatching. We use advanced robotics and drone technology to move your goods faster, safer, and smarter.',
-    image: { src: "/file/drone-robot.png", hint: "delivery drone" }
+    image: { src: "/drone-robot.png", hint: "delivery drone" }
   },
   {
     icon: <Rocket className="w-8 h-8 text-primary" />,
     title: 'Rockets',
     description: 'Let ROCKET handle your logistics with speed, precision, and 24/7 reliability. Whether it\'s freight, drivers, or last-minute runs — we dispatch with purpose.',
-    image: { src: "/file/rockets.png", hint: "space rocket" }
+    image: { src: "/rockets.png", hint: "space rocket" }
   }
 ];
 

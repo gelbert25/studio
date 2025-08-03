@@ -5,7 +5,7 @@ export default function Logo({ className }: { className?: string }) {
   return (
     <div className={cn("flex items-center gap-2 text-xl font-bold", className)}>
       <Image 
-        src="/file/logo.png"
+        src="/logo.png"
         alt="Express Routes Dispatch LLC Logo" 
         width={40} 
         height={40}

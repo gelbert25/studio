@@ -31,7 +31,7 @@ export default function Hero() {
         </div>
         <div className="mt-16">
             <Image 
-                src="/file/freight-dispatching.png"
+                src="/freight-dispatching.png"
                 alt="Freight Dispatching"
                 width={1200}
                 height={600}
