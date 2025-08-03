@@ -19,7 +19,7 @@ const features = [
     icon: <Train className="w-8 h-8 text-primary" />,
     title: 'Railroads',
     description: 'Specializing in rail freight logistics, we offer dependable and efficient train-based transport for businesses that need to move bulk goods the smart way.',
-    image: { src: "https://placehold.co/500x300.png", hint: "freight train" }
+    image: { src: "/file/user-request-image.png", hint: "freight train" }
   },
   {
     icon: <Truck className="w-8 h-8 text-primary" />,
