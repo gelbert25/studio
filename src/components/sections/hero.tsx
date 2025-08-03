@@ -21,7 +21,7 @@ export default function Hero() {
             </div>
             <div className="hero-image rounded-xl overflow-hidden aspect-square">
               <Image
-                src="/file/user-request-image.png"
+                src="/file/get-a-quote.png"
                 alt="Freight dispatching"
                 width={1024}
                 height={1024}
