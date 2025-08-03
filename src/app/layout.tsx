@@ -10,7 +10,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Express Routes Dispatch',
+  title: 'Express Routes Dispatch LLC',
   description: 'Stay on track.',
 };
 
