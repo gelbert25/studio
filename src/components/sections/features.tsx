@@ -7,7 +7,7 @@ const features = [
     icon: <Plane className="w-8 h-8 text-primary" />,
     title: 'Aircraft',
     description: 'We specialize in aircraft dispatch solutions for cargo, charter, and scheduled air transport. Whether domestic or international, we coordinate every flight with precision and speed.',
-    image: { src: "https://placehold.co/500x300.png", hint: "aircraft cargo" }
+    image: { src: "https://placehold.co/500x300.png", hint: "cargo plane" }
   },
   {
     icon: <Ship className="w-8 h-8 text-primary" />,
