@@ -1,9 +1,34 @@
+"use client";
+
 import type { PropsWithChildren } from "react";
 import Link from 'next/link';
-import { Home, LineChart, Package, Rocket, Settings, Users } from 'lucide-react';
+import { Home, LineChart, Package, Rocket, Settings, Users, LogOut, User as UserIcon } from 'lucide-react';
 import Logo from "@/components/logo";
+import { useAuth } from "@/hooks/use-auth";
+import { useRouter } from "next/navigation";
+import { Button } from "@/components/ui/button";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+
 
 export default function DashboardLayout({ children }: PropsWithChildren) {
+    const { user, loading, logout } = useAuth();
+    const router = useRouter();
+
+    if (loading) {
+        return <div>Loading...</div>; // Or a proper loading spinner component
+    }
+
+    if (!user) {
+        router.push('/login');
+        return null; // Render nothing while redirecting
+    }
+
+    const getInitials = (name: string | null | undefined) => {
+        if (!name) return 'U';
+        return name.split(' ').map(n => n[0]).join('');
+    }
+
     return (
         <div className="grid min-h-screen w-full md:grid-cols-[220px_1fr] lg:grid-cols-[280px_1fr]">
             <div className="hidden border-r bg-muted/40 md:block">
@@ -41,11 +66,37 @@ export default function DashboardLayout({ children }: PropsWithChildren) {
             </div>
             <div className="flex flex-col">
                 <header className="flex h-14 items-center gap-4 border-b bg-muted/40 px-4 lg:h-[60px] lg:px-6">
-                    {/* Mobile nav could go here */}
                     <div className="w-full flex-1">
                        {/* Can add a search bar here */}
                     </div>
-                    {/* User avatar dropdown can go here */}
+                     <DropdownMenu>
+                        <DropdownMenuTrigger asChild>
+                            <Button variant="secondary" size="icon" className="rounded-full">
+                                <Avatar>
+                                    <AvatarImage src={user.photoURL ?? undefined} />
+                                    <AvatarFallback>{getInitials(user.displayName)}</AvatarFallback>
+                                </Avatar>
+                                <span className="sr-only">Toggle user menu</span>
+                            </Button>
+                        </DropdownMenuTrigger>
+                        <DropdownMenuContent align="end">
+                            <DropdownMenuLabel>My Account</DropdownMenuLabel>
+                            <DropdownMenuSeparator />
+                            <DropdownMenuItem>
+                                <UserIcon className="mr-2 h-4 w-4" />
+                                <span>Profile</span>
+                            </DropdownMenuItem>
+                            <DropdownMenuItem>
+                                <Settings className="mr-2 h-4 w-4" />
+                                <span>Settings</span>
+                            </DropdownMenuItem>
+                            <DropdownMenuSeparator />
+                            <DropdownMenuItem onClick={logout}>
+                                <LogOut className="mr-2 h-4 w-4" />
+                               <span>Logout</span>
+                            </DropdownMenuItem>
+                        </DropdownMenuContent>
+                    </DropdownMenu>
                 </header>
                 <main className="flex flex-1 flex-col gap-4 p-4 lg:gap-6 lg:p-6">
                     {children}
