@@ -5,9 +5,8 @@ import { Card } from '@/components/ui/card';
 import { Mail, MapPin, Phone, Clock } from 'lucide-react';
 
 const contactInfo = [
-  { icon: <Mail className="w-6 h-6 text-primary" />, title: 'Email', value: 'hello@dispatchdynamics.com' },
-  { icon: <Phone className="w-6 h-6 text-primary" />, title: 'Phone', value: '+1 (555) 123-4567' },
-  { icon: <MapPin className="w-6 h-6 text-primary" />, title: 'Address', value: '123 Design Street, Creative District' },
+  { icon: <Mail className="w-6 h-6 text-primary" />, title: 'Email', value: 'sebastiangheorghee@gmail.com' },
+  { icon: <Phone className="w-6 h-6 text-primary" />, title: 'Phone', value: '(818)770-0479' },
   { icon: <Clock className="w-6 h-6 text-primary" />, title: 'Business Hours', value: 'Mon-Fri: 9AM-6PM' },
 ];
 
@@ -27,8 +26,13 @@ export default function Contact() {
                   <Input type="email" id="email" name="email" placeholder="Email Address" required className="bg-background/80"/>
                 </div>
               </div>
-              <div className="form-group">
-                <Input type="text" id="subject" name="subject" placeholder="Subject" className="bg-background/80"/>
+              <div className="grid sm:grid-cols-2 gap-6">
+                <div className="form-group">
+                    <Input type="tel" id="phone" name="phone" placeholder="Phone Number" className="bg-background/80" />
+                </div>
+                <div className="form-group">
+                  <Input type="text" id="subject" name="subject" placeholder="Subject" className="bg-background/80"/>
+                </div>
               </div>
               <div className="form-group">
                 <Textarea id="message" name="message" placeholder="Tell us about your project..." required rows={5} className="bg-background/80"/>
