@@ -52,7 +52,7 @@ export default function Header() {
                     <Link href="/login">Login</Link>
                 </Button>
                 <Button asChild>
-                    <Link href="/dashboard/optimize">Get a Quote</Link>
+                    <Link href="/signup">Sign Up</Link>
                 </Button>
             </div>
           </div>
