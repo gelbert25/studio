@@ -21,12 +21,12 @@ export default function Hero() {
             </div>
             <div className="hero-image rounded-xl overflow-hidden aspect-square">
               <Image
-                src="https://placehold.co/1024x1024.png"
+                src="/file/user-request-image.png"
                 alt="Freight dispatching"
                 width={1024}
                 height={1024}
                 className="object-cover w-full h-full"
-                data-ai-hint="logistics truck"
+                data-ai-hint="transport logistics"
               />
             </div>
           </div>
