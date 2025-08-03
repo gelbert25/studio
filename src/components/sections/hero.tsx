@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { Phone } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -18,7 +19,10 @@ export default function Hero() {
           </p>
           <div className="flex justify-center gap-4">
             <Button size="lg" asChild>
-                <Link href="/dashboard/optimize">Get a Quote</Link>
+                <a href="tel:8187700479">
+                    <Phone className="mr-2 h-5 w-5" />
+                    Call (818) 770-0479
+                </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
                 <Link href="#services">Our Services</Link>
