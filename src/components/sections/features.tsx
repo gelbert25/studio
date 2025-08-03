@@ -7,13 +7,13 @@ const features = [
     icon: <Plane className="w-8 h-8 text-primary" />,
     title: 'Aircraft',
     description: 'We specialize in aircraft dispatch solutions for cargo, charter, and scheduled air transport. Whether domestic or international, we coordinate every flight with precision and speed.',
-    image: { src: "https://placehold.co/500x300.png", hint: "cargo plane" }
+    image: { src: "/file/user-request-image.png", hint: "cargo plane" }
   },
   {
     icon: <Ship className="w-8 h-8 text-primary" />,
     title: 'Ferry',
     description: 'Our ferry dispatch service keeps your operations moving across the water with precision and care. We handle logistics, scheduling, and coordination so every trip runs like clockwork.',
-    image: { src: "https://placehold.co/500x300.png", hint: "ferry ship" }
+    image: { src: "/file/user-request-image.png", hint: "ferry ship" }
   },
   {
     icon: <Train className="w-8 h-8 text-primary" />,
