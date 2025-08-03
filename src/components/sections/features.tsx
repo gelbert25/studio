@@ -31,13 +31,13 @@ const features = [
     icon: <Bot className="w-8 h-8 text-primary" />,
     title: 'Drones & Robots',
     description: 'Welcome to the future of dispatching. We use advanced robotics and drone technology to move your goods faster, safer, and smarter.',
-    image: { src: "https://placehold.co/500x300.png", hint: "delivery drone" }
+    image: { src: "/file/user-request-image.png", hint: "delivery drone" }
   },
   {
     icon: <Rocket className="w-8 h-8 text-primary" />,
     title: 'Rockets',
     description: 'Let ROCKET handle your logistics with speed, precision, and 24/7 reliability. Whether it\'s freight, drivers, or last-minute runs — we dispatch with purpose.',
-    image: { src: "https://placehold.co/500x300.png", hint: "space rocket" }
+    image: { src: "/file/user-request-image.png", hint: "space rocket" }
   }
 ];
 
