@@ -6,7 +6,7 @@ export default function DashboardPage() {
             <h1 className="text-3xl font-bold tracking-tight font-headline mb-4">Dashboard</h1>
             <Card>
                 <CardHeader>
-                    <CardTitle>Welcome to Dispatch Dynamics</CardTitle>
+                    <CardTitle>Welcome to Express Routes Dispatch</CardTitle>
                     <CardDescription>
                         Here you can manage your dispatch operations, optimize routes, and track performance.
                         Select an option from the sidebar to get started.

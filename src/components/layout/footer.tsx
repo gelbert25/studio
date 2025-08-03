@@ -13,7 +13,7 @@ export default function Footer() {
               <Link href="#" className="text-foreground/80 hover:text-foreground transition-colors">Privacy Policy</Link>
               <Link href="#" className="text-foreground/80 hover:text-foreground transition-colors">Terms of Service</Link>
             </div>
-            <p className="text-sm text-foreground/60">&copy; 2024 Dispatch Dynamics. All rights reserved.</p>
+            <p className="text-sm text-foreground/60">&copy; 2024 Express Routes Dispatch. All rights reserved.</p>
           </div>
         </div>
       </div>

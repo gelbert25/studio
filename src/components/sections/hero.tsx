@@ -13,7 +13,7 @@ export default function Hero() {
                 GET A QUOTE
               </h1>
               <p className="text-lg text-foreground/80 mb-8">
-                Reliable, Efficient, and On-Time Freight Dispatching Services. We keep your wheels turning and your business moving forward.
+                Stay on track. We keep your wheels turning and your business moving forward.
               </p>
               <Button size="lg" asChild>
                 <Link href="tel:8187700479">Call Now</Link>
